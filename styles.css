@@ -1,0 +1,8 @@
+git init 
+git add . 
+git commit -m "Initial commit" 
+git branch -M main 
+git remote add origin https://github.com/tu-usuario/mi-proyecto-netli
+ fy.git 
+git push -u origin main 
+Asegurarse de reemplazar tu-usuario con el nombre de usuario en GitHub. 
